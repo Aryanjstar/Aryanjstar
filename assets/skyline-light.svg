@@ -4,7 +4,7 @@
 <rect x=".5" y=".5" width="799" height="335" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="28" y="32" font-size="12" font-weight="650" letter-spacing="2">MY YEAR, BUILT IN CODE</text>
 <text x="28" y="62" font-size="23" font-weight="700">331 contributions</text>
-<text x="772" y="32" text-anchor="end" class="caption">2025-11-30 → 2026-12-01</text>
+<text x="772" y="32" text-anchor="end" class="caption">2025-11-30 → 2026-12-03</text>
 <text x="772" y="58" text-anchor="end" class="caption">One building for each day</text>
 <g class="building" style="transform-origin:720.4px 157.2px;animation-delay:1.196s"><title>2026-11-29: 0 contributions</title>
 <path d="M720.4,157.2l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
@@ -194,7 +194,9 @@
 <path d="M532.6,186.95l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:113.19999999999999px 187.1px;animation-delay:0.138s"><title>2026-01-11: 10 contributions</title>
 <path d="M113.19999999999999,127.58482081195402l10,-4 5,5 -10,4z" fill="#4ac26b" stroke="#d1d9e0" stroke-width=".35"/>
-<path d="M113.19999999999999,127.58482081195402l5,5v59.515179188045984l-5,-5z" fill="#4ac26b"/><path d="M118.19999999999999,132.58482081195402l10,-4v59.515179188045984l-10,4z" fill="#4ac26b"/><path d="M118.19999999999999,132.58482081195402l10,-4v59.515179188045984l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:316.3px 187.35px;animation-delay:0.528s"><title>2026-04-27: 0 contributions</title>
+<path d="M113.19999999999999,127.58482081195402l5,5v59.515179188045984l-5,-5z" fill="#4ac26b"/><path d="M118.19999999999999,132.58482081195402l10,-4v59.515179188045984l-10,4z" fill="#4ac26b"/><path d="M118.19999999999999,132.58482081195402l10,-4v59.515179188045984l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:735.6999999999999px 187.2px;animation-delay:1.331s"><title>2026-12-02: 0 contributions</title>
+<path d="M735.6999999999999,187.2l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
+</g><g class="building" style="transform-origin:316.3px 187.35px;animation-delay:0.528s"><title>2026-04-27: 0 contributions</title>
 <path d="M316.3,187.35l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:519.4px 187.6px;animation-delay:0.918s"><title>2026-08-11: 0 contributions</title>
 <path d="M519.4,187.6l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
@@ -298,6 +300,8 @@
 <path d="M537.6999999999999,196.95l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:118.29999999999998px 197.1px;animation-delay:0.183s"><title>2026-01-12: 0 contributions</title>
 <path d="M118.29999999999998,197.1l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
+</g><g class="building" style="transform-origin:740.8px 197.2px;animation-delay:1.376s"><title>2026-12-03: 0 contributions</title>
+<path d="M740.8,197.2l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:321.4px 197.35px;animation-delay:0.573s"><title>2026-04-28: 0 contributions</title>
 <path d="M321.4,197.35l10,-4 5,5 -10,4z" fill="#eff2f5" stroke="#d1d9e0" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:524.5px 197.6px;animation-delay:0.963s"><title>2026-08-12: 0 contributions</title>
