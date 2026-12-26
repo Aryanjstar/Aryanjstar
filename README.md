@@ -18,17 +18,17 @@ I build AI systems from the first customer conversation through integration, eva
 
 | 🎙️ Production voice AI | 🧠 Agentic engineering | ⚙️ Automation |
 | :---: | :---: | :---: |
-| **7 agents · 5 languages** | **Argus + AutoLoop** | **100K lead entries · 10 campaigns** |
+| **10+ agents · 5 languages** | **Argus + AutoLoop** | **300K+ lead entries** |
 
 ## 🚀 What I build at Exotel
 
 **Forward Deployed Engineer · Jun 2026–present**<br>
 Previously **Tech Intern, GenAI · Oct 2025–Jun 2026**
 
-- **Production voice AI:** shipped 7 voice agents across 5 languages, with work spanning customer requirements, prompts, tools, knowledge bases, integrations and go-live.
+- **Production voice AI:** shipped 10+ voice agents across 5 languages, with work spanning customer requirements, prompts, tools, knowledge bases, integrations and go-live.
 - **Argus:** built a voicebot debugging and evaluation platform with a Google Chat interface, Gemini tool calling and latency analysis; reduced call triage from roughly 30 minutes to under a minute.
 - **AutoLoop, within Argus:** built a seven-stage workflow in an agentic harness with linked bot repositories and 16 agent skills. It generates scenarios, compares prompt techniques, selects winners and rolls back regressions. Argus/AutoLoop work with AI coding tools including Cursor and Claude Code; I also built its in-house voice simulator for **chat simulations → voice simulations → real-call validation**.
-- **Campaign automation:** processed 100K lead entries across 10 Kinetic Green campaigns with Python, Jenkins and AWS, including post-call lead reports and deterministic campaign PDFs.
+- **Campaign automation:** processed 300K+ lead entries across Kinetic Green campaign cycles with Python, Jenkins and AWS, including post-call lead reports and deterministic campaign PDFs.
 - **Backend integrations:** migrated Bawa's booking agent across 6 hotels, with HMAC-signed Camel routes, 313/313 route checks and 114/114 booking checks on staging before production cutover.
 
 <details>
