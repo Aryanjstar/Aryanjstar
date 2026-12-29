@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="336" viewBox="0 0 800 336" role="img" aria-labelledby="title desc">
-<title id="title">Aryan's contribution skyline</title><desc id="desc">One building per calendar day. Height uses the square root of that day's contributions. 431 GitHub-reported contributions; peak 42 on 2026-12-27.</desc>
+<title id="title">Aryan's contribution skyline</title><desc id="desc">One building per calendar day. Height uses the square root of that day's contributions. 438 GitHub-reported contributions; peak 43 on 2026-12-27.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;fill:#f0f6fc}.caption{font-size:11px;fill:#9198a1}.building{animation:rise .85s cubic-bezier(.2,.7,.3,1) both}@keyframes rise{from{transform:scaleY(.03);opacity:.25}to{transform:scaleY(1);opacity:1}}@media(prefers-reduced-motion:reduce){.building{animation:none}}</style>
 <rect x=".5" y=".5" width="799" height="335" rx="14" fill="#0d1117" stroke="#30363d"/>
 <text x="28" y="32" font-size="12" font-weight="650" letter-spacing="2">MY YEAR, BUILT IN CODE</text>
-<text x="28" y="62" font-size="23" font-weight="700">431 contributions</text>
-<text x="772" y="32" text-anchor="end" class="caption">2025-12-28 → 2026-12-28</text>
+<text x="28" y="62" font-size="23" font-weight="700">438 contributions</text>
+<text x="772" y="32" text-anchor="end" class="caption">2025-12-28 → 2026-12-29</text>
 <text x="772" y="58" text-anchor="end" class="caption">One building for each day</text>
-<g class="building" style="transform-origin:720.4px 157.2px;animation-delay:1.196s"><title>2026-12-27: 42 contributions</title>
+<g class="building" style="transform-origin:720.4px 157.2px;animation-delay:1.196s"><title>2026-12-27: 43 contributions</title>
 <path d="M720.4,73.19999999999999l10,-4 5,5 -10,4z" fill="#56d364" stroke="#30363d" stroke-width=".35"/>
 <path d="M720.4,73.19999999999999l5,5v84l-5,-5z" fill="#56d364"/><path d="M725.4,78.19999999999999l10,-4v84l-10,4z" fill="#56d364"/><path d="M725.4,78.19999999999999l10,-4v84l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:707.1999999999999px 157.85px;animation-delay:1.173s"><title>2026-12-20: 18 contributions</title>
-<path d="M707.1999999999999,101.1323600140698l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M707.1999999999999,101.1323600140698l5,5v56.71763998593019l-5,-5z" fill="#196c2e"/><path d="M712.1999999999999,106.1323600140698l10,-4v56.71763998593019l-10,4z" fill="#196c2e"/><path d="M712.1999999999999,106.1323600140698l10,-4v56.71763998593019l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:694px 158.5px;animation-delay:1.150s"><title>2026-12-13: 0 contributions</title>
+<path d="M707.1999999999999,101.73726550157018l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M707.1999999999999,101.73726550157018l5,5v56.112734498429816l-5,-5z" fill="#196c2e"/><path d="M712.1999999999999,106.73726550157018l10,-4v56.112734498429816l-10,4z" fill="#196c2e"/><path d="M712.1999999999999,106.73726550157018l10,-4v56.112734498429816l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:694px 158.5px;animation-delay:1.150s"><title>2026-12-13: 0 contributions</title>
 <path d="M694,158.5l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:680.8px 159.15px;animation-delay:1.127s"><title>2026-12-06: 0 contributions</title>
 <path d="M680.8,159.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:667.5999999999999px 159.8px;animation-delay:1.104s"><title>2026-11-29: 0 contributions</title>
 <path d="M667.5999999999999,159.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:654.4px 160.45px;animation-delay:1.081s"><title>2026-11-22: 4 contributions</title>
-<path d="M654.4,131.07007070598945l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M654.4,131.07007070598945l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M659.4,136.07007070598945l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M659.4,136.07007070598945l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:641.1999999999999px 161.1px;animation-delay:1.058s"><title>2026-11-15: 0 contributions</title>
+<path d="M654.4,131.35522588744846l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M654.4,131.35522588744846l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M659.4,136.35522588744846l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M659.4,136.35522588744846l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:641.1999999999999px 161.1px;animation-delay:1.058s"><title>2026-11-15: 0 contributions</title>
 <path d="M641.1999999999999,161.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:628px 161.75px;animation-delay:1.035s"><title>2026-11-08: 4 contributions</title>
-<path d="M628,132.37007070598946l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M628,132.37007070598946l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M633,137.37007070598946l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M633,137.37007070598946l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:614.8px 162.4px;animation-delay:1.012s"><title>2026-11-01: 0 contributions</title>
+<path d="M628,132.65522588744847l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M628,132.65522588744847l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M633,137.65522588744847l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M633,137.65522588744847l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:614.8px 162.4px;animation-delay:1.012s"><title>2026-11-01: 0 contributions</title>
 <path d="M614.8,162.4l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:601.6px 163.05px;animation-delay:0.989s"><title>2026-10-25: 11 contributions</title>
-<path d="M601.6,117.62046105818645l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M601.6,117.62046105818645l5,5v45.42953894181356l-5,-5z" fill="#196c2e"/><path d="M606.6,122.62046105818645l10,-4v45.42953894181356l-10,4z" fill="#196c2e"/><path d="M606.6,122.62046105818645l10,-4v45.42953894181356l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:588.4px 163.7px;animation-delay:0.966s"><title>2026-10-18: 15 contributions</title>
-<path d="M588.4,111.48846993129143l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M588.4,111.48846993129143l5,5v52.21153006870855l-5,-5z" fill="#196c2e"/><path d="M593.4,116.48846993129143l10,-4v52.21153006870855l-10,4z" fill="#196c2e"/><path d="M593.4,116.48846993129143l10,-4v52.21153006870855l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:575.1999999999999px 164.35px;animation-delay:0.943s"><title>2026-10-11: 1 contributions</title>
-<path d="M575.1999999999999,147.16003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M575.1999999999999,147.16003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M580.1999999999999,152.16003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M580.1999999999999,152.16003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:562px 165px;animation-delay:0.920s"><title>2026-10-04: 1 contributions</title>
-<path d="M562,147.81003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M562,147.81003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M567,152.81003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M567,152.81003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:548.8px 165.65px;animation-delay:0.897s"><title>2026-09-27: 20 contributions</title>
-<path d="M548.8,106.13482081195403l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M548.8,106.13482081195403l5,5v59.515179188045984l-5,-5z" fill="#196c2e"/><path d="M553.8,111.13482081195403l10,-4v59.515179188045984l-10,4z" fill="#196c2e"/><path d="M553.8,111.13482081195403l10,-4v59.515179188045984l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:535.5999999999999px 166.3px;animation-delay:0.874s"><title>2026-09-20: 0 contributions</title>
+<path d="M601.6,118.09333743014903l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M601.6,118.09333743014903l5,5v44.956662569850984l-5,-5z" fill="#196c2e"/><path d="M606.6,123.09333743014903l10,-4v44.956662569850984l-10,4z" fill="#196c2e"/><path d="M606.6,123.09333743014903l10,-4v44.956662569850984l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:588.4px 163.7px;animation-delay:0.966s"><title>2026-10-18: 15 contributions</title>
+<path d="M588.4,112.04067056572914l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M588.4,112.04067056572914l5,5v51.659329434270845l-5,-5z" fill="#196c2e"/><path d="M593.4,117.04067056572914l10,-4v51.659329434270845l-10,4z" fill="#196c2e"/><path d="M593.4,117.04067056572914l10,-4v51.659329434270845l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:575.1999999999999px 164.35px;animation-delay:0.943s"><title>2026-10-11: 1 contributions</title>
+<path d="M575.1999999999999,147.30261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M575.1999999999999,147.30261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M580.1999999999999,152.30261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M580.1999999999999,152.30261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:562px 165px;animation-delay:0.920s"><title>2026-10-04: 1 contributions</title>
+<path d="M562,147.95261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M562,147.95261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M567,152.95261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M567,152.95261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:548.8px 165.65px;animation-delay:0.897s"><title>2026-09-27: 20 contributions</title>
+<path d="M548.8,106.7724471818326l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M548.8,106.7724471818326l5,5v58.87755281816741l-5,-5z" fill="#196c2e"/><path d="M553.8,111.7724471818326l10,-4v58.87755281816741l-10,4z" fill="#196c2e"/><path d="M553.8,111.7724471818326l10,-4v58.87755281816741l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:535.5999999999999px 166.3px;animation-delay:0.874s"><title>2026-09-20: 0 contributions</title>
 <path d="M535.5999999999999,166.3l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:522.4px 166.95px;animation-delay:0.851s"><title>2026-09-13: 0 contributions</title>
 <path d="M522.4,166.95l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:725.5px 167.2px;animation-delay:1.241s"><title>2026-12-28: 8 contributions</title>
-<path d="M725.5,127.72157334271319l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M725.5,127.72157334271319l5,5v39.478426657286796l-5,-5z" fill="#033a16"/><path d="M730.5,132.72157334271319l10,-4v39.478426657286796l-10,4z" fill="#033a16"/><path d="M730.5,132.72157334271319l10,-4v39.478426657286796l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:509.2px 167.6px;animation-delay:0.828s"><title>2026-09-06: 0 contributions</title>
+<path d="M725.5,128.12484366771344l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M725.5,128.12484366771344l5,5v39.07515633228654l-5,-5z" fill="#033a16"/><path d="M730.5,133.12484366771344l10,-4v39.07515633228654l-10,4z" fill="#033a16"/><path d="M730.5,133.12484366771344l10,-4v39.07515633228654l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:509.2px 167.6px;animation-delay:0.828s"><title>2026-09-06: 0 contributions</title>
 <path d="M509.2,167.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:712.3px 167.85px;animation-delay:1.218s"><title>2026-12-21: 0 contributions</title>
 <path d="M712.3,167.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -59,28 +59,28 @@
 </g><g class="building" style="transform-origin:456.4px 170.2px;animation-delay:0.736s"><title>2026-08-09: 0 contributions</title>
 <path d="M456.4,170.2l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:659.5px 170.45px;animation-delay:1.126s"><title>2026-11-23: 4 contributions</title>
-<path d="M659.5,141.07007070598945l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M659.5,141.07007070598945l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M664.5,146.07007070598945l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M664.5,146.07007070598945l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:443.2px 170.85px;animation-delay:0.713s"><title>2026-08-02: 0 contributions</title>
+<path d="M659.5,141.35522588744846l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M659.5,141.35522588744846l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M664.5,146.35522588744846l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M664.5,146.35522588744846l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:443.2px 170.85px;animation-delay:0.713s"><title>2026-08-02: 0 contributions</title>
 <path d="M443.2,170.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:646.3px 171.1px;animation-delay:1.103s"><title>2026-11-16: 0 contributions</title>
 <path d="M646.3,171.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:430px 171.5px;animation-delay:0.690s"><title>2026-07-26: 3 contributions</title>
-<path d="M430,145.3863618889185l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M430,145.3863618889185l5,5v26.113638111081528l-5,-5z" fill="#033a16"/><path d="M435,150.3863618889185l10,-4v26.113638111081528l-10,4z" fill="#033a16"/><path d="M435,150.3863618889185l10,-4v26.113638111081528l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:633.1px 171.75px;animation-delay:1.080s"><title>2026-11-09: 0 contributions</title>
+<path d="M430,145.6333135200827l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M430,145.6333135200827l5,5v25.866686479917284l-5,-5z" fill="#033a16"/><path d="M435,150.6333135200827l10,-4v25.866686479917284l-10,4z" fill="#033a16"/><path d="M435,150.6333135200827l10,-4v25.866686479917284l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:633.1px 171.75px;animation-delay:1.080s"><title>2026-11-09: 0 contributions</title>
 <path d="M633.1,171.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:416.79999999999995px 172.15px;animation-delay:0.667s"><title>2026-07-19: 13 contributions</title>
-<path d="M416.79999999999995,123.19845741912926l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M416.79999999999995,123.19845741912926l5,5v48.95154258087076l-5,-5z" fill="#196c2e"/><path d="M421.79999999999995,128.19845741912926l10,-4v48.95154258087076l-10,4z" fill="#196c2e"/><path d="M421.79999999999995,128.19845741912926l10,-4v48.95154258087076l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:619.9px 172.4px;animation-delay:1.057s"><title>2026-11-02: 6 contributions</title>
-<path d="M619.9,137.54080663227106l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M619.9,137.54080663227106l5,5v34.85919336772895l-5,-5z" fill="#033a16"/><path d="M624.9,142.54080663227106l10,-4v34.85919336772895l-10,4z" fill="#033a16"/><path d="M624.9,142.54080663227106l10,-4v34.85919336772895l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:403.59999999999997px 172.8px;animation-delay:0.644s"><title>2026-07-12: 1 contributions</title>
-<path d="M403.59999999999997,155.61003535299474l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M403.59999999999997,155.61003535299474l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M408.59999999999997,160.61003535299474l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M408.59999999999997,160.61003535299474l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:606.7px 173.05px;animation-delay:1.034s"><title>2026-10-26: 0 contributions</title>
+<path d="M416.79999999999995,123.71252823323655l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M416.79999999999995,123.71252823323655l5,5v48.43747176676345l-5,-5z" fill="#196c2e"/><path d="M421.79999999999995,128.71252823323655l10,-4v48.43747176676345l-10,4z" fill="#196c2e"/><path d="M421.79999999999995,128.71252823323655l10,-4v48.43747176676345l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:619.9px 172.4px;animation-delay:1.057s"><title>2026-11-02: 6 contributions</title>
+<path d="M619.9,137.8900489783137l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M619.9,137.8900489783137l5,5v34.50995102168632l-5,-5z" fill="#033a16"/><path d="M624.9,142.8900489783137l10,-4v34.50995102168632l-10,4z" fill="#033a16"/><path d="M624.9,142.8900489783137l10,-4v34.50995102168632l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:403.59999999999997px 172.8px;animation-delay:0.644s"><title>2026-07-12: 1 contributions</title>
+<path d="M403.59999999999997,155.75261294372424l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M403.59999999999997,155.75261294372424l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M408.59999999999997,160.75261294372424l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M408.59999999999997,160.75261294372424l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:606.7px 173.05px;animation-delay:1.034s"><title>2026-10-26: 0 contributions</title>
 <path d="M606.7,173.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:390.4px 173.45px;animation-delay:0.621s"><title>2026-07-05: 0 contributions</title>
 <path d="M390.4,173.45l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:593.5px 173.7px;animation-delay:1.011s"><title>2026-10-19: 2 contributions</title>
-<path d="M593.5,151.4607866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M593.5,151.4607866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M598.5,156.4607866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M598.5,156.4607866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:377.2px 174.1px;animation-delay:0.598s"><title>2026-06-28: 0 contributions</title>
+<path d="M593.5,151.6624218338567l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M593.5,151.6624218338567l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M598.5,156.6624218338567l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M598.5,156.6624218338567l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:377.2px 174.1px;animation-delay:0.598s"><title>2026-06-28: 0 contributions</title>
 <path d="M377.2,174.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:580.3px 174.35px;animation-delay:0.988s"><title>2026-10-12: 0 contributions</title>
 <path d="M580.3,174.35l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -100,13 +100,15 @@
 <path d="M324.4,176.7l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:527.5px 176.95px;animation-delay:0.896s"><title>2026-09-14: 0 contributions</title>
 <path d="M527.5,176.95l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
-</g><g class="building" style="transform-origin:311.2px 177.35px;animation-delay:0.483s"><title>2026-05-24: 0 contributions</title>
+</g><g class="building" style="transform-origin:730.6px 177.2px;animation-delay:1.286s"><title>2026-12-29: 6 contributions</title>
+<path d="M730.6,142.69004897831365l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M730.6,142.69004897831365l5,5v34.50995102168632l-5,-5z" fill="#033a16"/><path d="M735.6,147.69004897831365l10,-4v34.50995102168632l-10,4z" fill="#033a16"/><path d="M735.6,147.69004897831365l10,-4v34.50995102168632l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:311.2px 177.35px;animation-delay:0.483s"><title>2026-05-24: 0 contributions</title>
 <path d="M311.2,177.35l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:514.3px 177.6px;animation-delay:0.873s"><title>2026-09-07: 0 contributions</title>
 <path d="M514.3,177.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:717.4px 177.85px;animation-delay:1.263s"><title>2026-12-22: 23 contributions</title>
-<path d="M717.4,114.38898327782455l10,-4 5,5 -10,4z" fill="#2ea043" stroke="#30363d" stroke-width=".35"/>
-<path d="M717.4,114.38898327782455l5,5v63.461016722175444l-5,-5z" fill="#2ea043"/><path d="M722.4,119.38898327782455l10,-4v63.461016722175444l-10,4z" fill="#2ea043"/><path d="M722.4,119.38898327782455l10,-4v63.461016722175444l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:298px 178px;animation-delay:0.460s"><title>2026-05-17: 0 contributions</title>
+<path d="M717.4,115.07276138196303l10,-4 5,5 -10,4z" fill="#2ea043" stroke="#30363d" stroke-width=".35"/>
+<path d="M717.4,115.07276138196303l5,5v62.777238618036954l-5,-5z" fill="#2ea043"/><path d="M722.4,120.07276138196303l10,-4v62.777238618036954l-10,4z" fill="#2ea043"/><path d="M722.4,120.07276138196303l10,-4v62.777238618036954l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:298px 178px;animation-delay:0.460s"><title>2026-05-17: 0 contributions</title>
 <path d="M298,178l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:501.1px 178.25px;animation-delay:0.850s"><title>2026-08-31: 0 contributions</title>
 <path d="M501.1,178.25l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -137,20 +139,20 @@
 </g><g class="building" style="transform-origin:651.4px 181.1px;animation-delay:1.148s"><title>2026-11-17: 0 contributions</title>
 <path d="M651.4,181.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:232px 181.25px;animation-delay:0.345s"><title>2026-04-12: 2 contributions</title>
-<path d="M232,159.0107866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M232,159.0107866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M237,164.0107866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M237,164.0107866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:435.1px 181.5px;animation-delay:0.735s"><title>2026-07-27: 0 contributions</title>
+<path d="M232,159.21242183385672l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M232,159.21242183385672l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M237,164.21242183385672l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M237,164.21242183385672l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:435.1px 181.5px;animation-delay:0.735s"><title>2026-07-27: 0 contributions</title>
 <path d="M435.1,181.5l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:638.2px 181.75px;animation-delay:1.125s"><title>2026-11-10: 1 contributions</title>
-<path d="M638.2,164.56003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M638.2,164.56003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M643.2,169.56003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M643.2,169.56003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:218.79999999999998px 181.9px;animation-delay:0.322s"><title>2026-04-05: 0 contributions</title>
+<path d="M638.2,164.70261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M638.2,164.70261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M643.2,169.70261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M643.2,169.70261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:218.79999999999998px 181.9px;animation-delay:0.322s"><title>2026-04-05: 0 contributions</title>
 <path d="M218.79999999999998,181.9l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:421.9px 182.15px;animation-delay:0.712s"><title>2026-07-20: 0 contributions</title>
 <path d="M421.9,182.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:625px 182.4px;animation-delay:1.102s"><title>2026-11-03: 17 contributions</title>
-<path d="M625,127.13948818785221l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M625,127.13948818785221l5,5v55.26051181214779l-5,-5z" fill="#196c2e"/><path d="M630,132.1394881878522l10,-4v55.26051181214779l-10,4z" fill="#196c2e"/><path d="M630,132.1394881878522l10,-4v55.26051181214779l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:205.6px 182.55px;animation-delay:0.299s"><title>2026-03-29: 6 contributions</title>
-<path d="M205.6,147.69080663227106l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M205.6,147.69080663227106l5,5v34.85919336772895l-5,-5z" fill="#033a16"/><path d="M210.6,152.69080663227106l10,-4v34.85919336772895l-10,4z" fill="#033a16"/><path d="M210.6,152.69080663227106l10,-4v34.85919336772895l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:408.7px 182.8px;animation-delay:0.689s"><title>2026-07-13: 0 contributions</title>
+<path d="M625,127.727350654276l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M625,127.727350654276l5,5v54.672649345724004l-5,-5z" fill="#196c2e"/><path d="M630,132.727350654276l10,-4v54.672649345724004l-10,4z" fill="#196c2e"/><path d="M630,132.727350654276l10,-4v54.672649345724004l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:205.6px 182.55px;animation-delay:0.299s"><title>2026-03-29: 6 contributions</title>
+<path d="M205.6,148.04004897831368l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M205.6,148.04004897831368l5,5v34.50995102168632l-5,-5z" fill="#033a16"/><path d="M210.6,153.04004897831368l10,-4v34.50995102168632l-10,4z" fill="#033a16"/><path d="M210.6,153.04004897831368l10,-4v34.50995102168632l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:408.7px 182.8px;animation-delay:0.689s"><title>2026-07-13: 0 contributions</title>
 <path d="M408.7,182.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:611.8000000000001px 183.05px;animation-delay:1.079s"><title>2026-10-27: 0 contributions</title>
 <path d="M611.8000000000001,183.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -159,8 +161,8 @@
 </g><g class="building" style="transform-origin:395.5px 183.45px;animation-delay:0.666s"><title>2026-07-06: 0 contributions</title>
 <path d="M395.5,183.45l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:598.6px 183.7px;animation-delay:1.056s"><title>2026-10-20: 9 contributions</title>
-<path d="M598.6,142.1301060589842l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M598.6,142.1301060589842l5,5v41.56989394101578l-5,-5z" fill="#033a16"/><path d="M603.6,147.1301060589842l10,-4v41.56989394101578l-10,4z" fill="#033a16"/><path d="M603.6,147.1301060589842l10,-4v41.56989394101578l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:179.2px 183.85px;animation-delay:0.253s"><title>2026-03-15: 0 contributions</title>
+<path d="M598.6,142.5578388311727l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M598.6,142.5578388311727l5,5v41.14216116882731l-5,-5z" fill="#033a16"/><path d="M603.6,147.5578388311727l10,-4v41.14216116882731l-10,4z" fill="#033a16"/><path d="M603.6,147.5578388311727l10,-4v41.14216116882731l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:179.2px 183.85px;animation-delay:0.253s"><title>2026-03-15: 0 contributions</title>
 <path d="M179.2,183.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:382.3px 184.1px;animation-delay:0.643s"><title>2026-06-29: 0 contributions</title>
 <path d="M382.3,184.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -171,16 +173,16 @@
 </g><g class="building" style="transform-origin:369.1px 184.75px;animation-delay:0.620s"><title>2026-06-22: 0 contributions</title>
 <path d="M369.1,184.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:572.2px 185px;animation-delay:1.010s"><title>2026-10-06: 4 contributions</title>
-<path d="M572.2,155.62007070598946l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M572.2,155.62007070598946l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M577.2,160.62007070598946l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M577.2,160.62007070598946l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:152.8px 185.15px;animation-delay:0.207s"><title>2026-03-01: 0 contributions</title>
+<path d="M572.2,155.90522588744847l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M572.2,155.90522588744847l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M577.2,160.90522588744847l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M577.2,160.90522588744847l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:152.8px 185.15px;animation-delay:0.207s"><title>2026-03-01: 0 contributions</title>
 <path d="M152.8,185.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:355.9px 185.4px;animation-delay:0.597s"><title>2026-06-15: 0 contributions</title>
 <path d="M355.9,185.4l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:559px 185.65px;animation-delay:0.987s"><title>2026-09-29: 0 contributions</title>
 <path d="M559,185.65l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:139.6px 185.8px;animation-delay:0.184s"><title>2026-02-22: 4 contributions</title>
-<path d="M139.6,156.42007070598947l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M139.6,156.42007070598947l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M144.6,161.42007070598947l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M144.6,161.42007070598947l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:342.7px 186.05px;animation-delay:0.574s"><title>2026-06-08: 0 contributions</title>
+<path d="M139.6,156.70522588744848l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M139.6,156.70522588744848l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M144.6,161.70522588744848l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M144.6,161.70522588744848l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:342.7px 186.05px;animation-delay:0.574s"><title>2026-06-08: 0 contributions</title>
 <path d="M342.7,186.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:545.8px 186.3px;animation-delay:0.964s"><title>2026-09-22: 0 contributions</title>
 <path d="M545.8,186.3l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -197,10 +199,10 @@
 </g><g class="building" style="transform-origin:519.4px 187.6px;animation-delay:0.918s"><title>2026-09-08: 0 contributions</title>
 <path d="M519.4,187.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:100px 187.75px;animation-delay:0.115s"><title>2026-02-01: 2 contributions</title>
-<path d="M100,165.5107866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M100,165.5107866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M105,170.5107866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M105,170.5107866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:722.4999999999999px 187.85px;animation-delay:1.308s"><title>2026-12-23: 13 contributions</title>
-<path d="M722.4999999999999,138.89845741912924l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M722.4999999999999,138.89845741912924l5,5v48.95154258087076l-5,-5z" fill="#196c2e"/><path d="M727.4999999999999,143.89845741912924l10,-4v48.95154258087076l-10,4z" fill="#196c2e"/><path d="M727.4999999999999,143.89845741912924l10,-4v48.95154258087076l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:303.1px 188px;animation-delay:0.505s"><title>2026-05-18: 0 contributions</title>
+<path d="M100,165.71242183385672l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M100,165.71242183385672l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M105,170.71242183385672l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M105,170.71242183385672l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:722.4999999999999px 187.85px;animation-delay:1.308s"><title>2026-12-23: 13 contributions</title>
+<path d="M722.4999999999999,139.41252823323654l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M722.4999999999999,139.41252823323654l5,5v48.43747176676345l-5,-5z" fill="#196c2e"/><path d="M727.4999999999999,144.41252823323654l10,-4v48.43747176676345l-10,4z" fill="#196c2e"/><path d="M727.4999999999999,144.41252823323654l10,-4v48.43747176676345l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:303.1px 188px;animation-delay:0.505s"><title>2026-05-18: 0 contributions</title>
 <path d="M303.1,188l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:506.2px 188.25px;animation-delay:0.895s"><title>2026-09-01: 0 contributions</title>
 <path d="M506.2,188.25l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -221,8 +223,8 @@
 </g><g class="building" style="transform-origin:479.79999999999995px 189.55px;animation-delay:0.849s"><title>2026-08-18: 0 contributions</title>
 <path d="M479.79999999999995,189.55l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:60.4px 189.7px;animation-delay:0.046s"><title>2026-01-11: 10 contributions</title>
-<path d="M60.4,146.15194711853292l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M60.4,146.15194711853292l5,5v43.548052881467065l-5,-5z" fill="#033a16"/><path d="M65.4,151.15194711853292l10,-4v43.548052881467065l-10,4z" fill="#033a16"/><path d="M65.4,151.15194711853292l10,-4v43.548052881467065l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:682.8999999999999px 189.8px;animation-delay:1.239s"><title>2026-12-02: 0 contributions</title>
+<path d="M60.4,146.60281704853742l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M60.4,146.60281704853742l5,5v43.09718295146256l-5,-5z" fill="#033a16"/><path d="M65.4,151.60281704853742l10,-4v43.09718295146256l-10,4z" fill="#033a16"/><path d="M65.4,151.60281704853742l10,-4v43.09718295146256l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:682.8999999999999px 189.8px;animation-delay:1.239s"><title>2026-12-02: 0 contributions</title>
 <path d="M682.8999999999999,189.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:263.5px 189.95px;animation-delay:0.436s"><title>2026-04-27: 0 contributions</title>
 <path d="M263.5,189.95l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -231,8 +233,8 @@
 </g><g class="building" style="transform-origin:47.2px 190.35px;animation-delay:0.023s"><title>2026-01-04: 0 contributions</title>
 <path d="M47.2,190.35l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:669.6999999999999px 190.45px;animation-delay:1.216s"><title>2026-11-25: 5 contributions</title>
-<path d="M669.6999999999999,158.192410405977l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M669.6999999999999,158.192410405977l5,5v32.25758959402299l-5,-5z" fill="#033a16"/><path d="M674.6999999999999,163.192410405977l10,-4v32.25758959402299l-10,4z" fill="#033a16"/><path d="M674.6999999999999,163.192410405977l10,-4v32.25758959402299l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:250.29999999999998px 190.6px;animation-delay:0.413s"><title>2026-04-20: 0 contributions</title>
+<path d="M669.6999999999999,158.51122359091627l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M669.6999999999999,158.51122359091627l5,5v31.938776409083705l-5,-5z" fill="#033a16"/><path d="M674.6999999999999,163.51122359091627l10,-4v31.938776409083705l-10,4z" fill="#033a16"/><path d="M674.6999999999999,163.51122359091627l10,-4v31.938776409083705l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:250.29999999999998px 190.6px;animation-delay:0.413s"><title>2026-04-20: 0 contributions</title>
 <path d="M250.29999999999998,190.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:453.4px 190.85px;animation-delay:0.803s"><title>2026-08-04: 0 contributions</title>
 <path d="M453.4,190.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -251,10 +253,10 @@
 </g><g class="building" style="transform-origin:426.99999999999994px 192.15px;animation-delay:0.757s"><title>2026-07-21: 0 contributions</title>
 <path d="M426.99999999999994,192.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:630.0999999999999px 192.4px;animation-delay:1.147s"><title>2026-11-04: 8 contributions</title>
-<path d="M630.0999999999999,152.9215733427132l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M630.0999999999999,152.9215733427132l5,5v39.478426657286796l-5,-5z" fill="#033a16"/><path d="M635.0999999999999,157.9215733427132l10,-4v39.478426657286796l-10,4z" fill="#033a16"/><path d="M635.0999999999999,157.9215733427132l10,-4v39.478426657286796l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:210.7px 192.55px;animation-delay:0.344s"><title>2026-03-30: 2 contributions</title>
-<path d="M210.7,170.31078667135662l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M210.7,170.31078667135662l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M215.7,175.31078667135662l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M215.7,175.31078667135662l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:413.79999999999995px 192.8px;animation-delay:0.734s"><title>2026-07-14: 0 contributions</title>
+<path d="M630.0999999999999,153.32484366771348l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M630.0999999999999,153.32484366771348l5,5v39.07515633228654l-5,-5z" fill="#033a16"/><path d="M635.0999999999999,158.32484366771348l10,-4v39.07515633228654l-10,4z" fill="#033a16"/><path d="M635.0999999999999,158.32484366771348l10,-4v39.07515633228654l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:210.7px 192.55px;animation-delay:0.344s"><title>2026-03-30: 2 contributions</title>
+<path d="M210.7,170.51242183385673l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M210.7,170.51242183385673l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M215.7,175.51242183385673l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M215.7,175.51242183385673l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:413.79999999999995px 192.8px;animation-delay:0.734s"><title>2026-07-14: 0 contributions</title>
 <path d="M413.79999999999995,192.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:616.9px 193.05px;animation-delay:1.124s"><title>2026-10-28: 0 contributions</title>
 <path d="M616.9,193.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -263,8 +265,8 @@
 </g><g class="building" style="transform-origin:400.59999999999997px 193.45px;animation-delay:0.711s"><title>2026-07-07: 0 contributions</title>
 <path d="M400.59999999999997,193.45l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:603.6999999999999px 193.7px;animation-delay:1.101s"><title>2026-10-21: 1 contributions</title>
-<path d="M603.6999999999999,176.51003535299472l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M603.6999999999999,176.51003535299472l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M608.6999999999999,181.51003535299472l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M608.6999999999999,181.51003535299472l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:184.29999999999998px 193.85px;animation-delay:0.298s"><title>2026-03-16: 0 contributions</title>
+<path d="M603.6999999999999,176.65261294372422l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M603.6999999999999,176.65261294372422l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M608.6999999999999,181.65261294372422l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M608.6999999999999,181.65261294372422l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:184.29999999999998px 193.85px;animation-delay:0.298s"><title>2026-03-16: 0 contributions</title>
 <path d="M184.29999999999998,193.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:387.4px 194.1px;animation-delay:0.688s"><title>2026-06-30: 0 contributions</title>
 <path d="M387.4,194.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -281,8 +283,8 @@
 </g><g class="building" style="transform-origin:360.99999999999994px 195.4px;animation-delay:0.642s"><title>2026-06-16: 0 contributions</title>
 <path d="M360.99999999999994,195.4l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:564.0999999999999px 195.65px;animation-delay:1.032s"><title>2026-09-30: 5 contributions</title>
-<path d="M564.0999999999999,163.39241040597702l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M564.0999999999999,163.39241040597702l5,5v32.25758959402299l-5,-5z" fill="#033a16"/><path d="M569.0999999999999,168.39241040597702l10,-4v32.25758959402299l-10,4z" fill="#033a16"/><path d="M569.0999999999999,168.39241040597702l10,-4v32.25758959402299l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:144.7px 195.8px;animation-delay:0.229s"><title>2026-02-23: 0 contributions</title>
+<path d="M564.0999999999999,163.7112235909163l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M564.0999999999999,163.7112235909163l5,5v31.938776409083705l-5,-5z" fill="#033a16"/><path d="M569.0999999999999,168.7112235909163l10,-4v31.938776409083705l-10,4z" fill="#033a16"/><path d="M569.0999999999999,168.7112235909163l10,-4v31.938776409083705l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:144.7px 195.8px;animation-delay:0.229s"><title>2026-02-23: 0 contributions</title>
 <path d="M144.7,195.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:347.79999999999995px 196.05px;animation-delay:0.619s"><title>2026-06-09: 0 contributions</title>
 <path d="M347.79999999999995,196.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -301,10 +303,10 @@
 </g><g class="building" style="transform-origin:524.5px 197.6px;animation-delay:0.963s"><title>2026-09-09: 0 contributions</title>
 <path d="M524.5,197.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:105.1px 197.75px;animation-delay:0.160s"><title>2026-02-02: 2 contributions</title>
-<path d="M105.1,175.5107866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M105.1,175.5107866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M110.1,180.5107866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M110.1,180.5107866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:727.5999999999999px 197.85px;animation-delay:1.353s"><title>2026-12-24: 10 contributions</title>
-<path d="M727.5999999999999,154.30194711853292l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M727.5999999999999,154.30194711853292l5,5v43.548052881467065l-5,-5z" fill="#033a16"/><path d="M732.5999999999999,159.30194711853292l10,-4v43.548052881467065l-10,4z" fill="#033a16"/><path d="M732.5999999999999,159.30194711853292l10,-4v43.548052881467065l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:308.2px 198px;animation-delay:0.550s"><title>2026-05-19: 0 contributions</title>
+<path d="M105.1,175.71242183385672l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M105.1,175.71242183385672l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M110.1,180.71242183385672l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M110.1,180.71242183385672l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:727.5999999999999px 197.85px;animation-delay:1.353s"><title>2026-12-24: 10 contributions</title>
+<path d="M727.5999999999999,154.75281704853745l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M727.5999999999999,154.75281704853745l5,5v43.09718295146256l-5,-5z" fill="#033a16"/><path d="M732.5999999999999,159.75281704853745l10,-4v43.09718295146256l-10,4z" fill="#033a16"/><path d="M732.5999999999999,159.75281704853745l10,-4v43.09718295146256l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:308.2px 198px;animation-delay:0.550s"><title>2026-05-19: 0 contributions</title>
 <path d="M308.2,198l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:511.3px 198.25px;animation-delay:0.940s"><title>2026-09-02: 0 contributions</title>
 <path d="M511.3,198.25l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -315,8 +317,8 @@
 </g><g class="building" style="transform-origin:294.99999999999994px 198.65px;animation-delay:0.527s"><title>2026-05-12: 0 contributions</title>
 <path d="M294.99999999999994,198.65l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:498.09999999999997px 198.9px;animation-delay:0.917s"><title>2026-08-26: 2 contributions</title>
-<path d="M498.09999999999997,176.66078667135662l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M498.09999999999997,176.66078667135662l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M503.09999999999997,181.66078667135662l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M503.09999999999997,181.66078667135662l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:78.69999999999999px 199.05px;animation-delay:0.114s"><title>2026-01-19: 0 contributions</title>
+<path d="M498.09999999999997,176.86242183385673l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M498.09999999999997,176.86242183385673l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M503.09999999999997,181.86242183385673l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M503.09999999999997,181.86242183385673l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:78.69999999999999px 199.05px;animation-delay:0.114s"><title>2026-01-19: 0 contributions</title>
 <path d="M78.69999999999999,199.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:701.1999999999999px 199.15px;animation-delay:1.307s"><title>2026-12-10: 0 contributions</title>
 <path d="M701.1999999999999,199.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -341,12 +343,12 @@
 </g><g class="building" style="transform-origin:458.5px 200.85px;animation-delay:0.848s"><title>2026-08-05: 0 contributions</title>
 <path d="M458.5,200.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:39.1px 201px;animation-delay:0.045s"><title>2025-12-29: 1 contributions</title>
-<path d="M39.1,183.81003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M39.1,183.81003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M44.1,188.81003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M44.1,188.81003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:661.5999999999999px 201.1px;animation-delay:1.238s"><title>2026-11-19: 0 contributions</title>
+<path d="M39.1,183.95261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M39.1,183.95261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M44.1,188.95261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M44.1,188.95261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:661.5999999999999px 201.1px;animation-delay:1.238s"><title>2026-11-19: 0 contributions</title>
 <path d="M661.5999999999999,201.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:242.2px 201.25px;animation-delay:0.435s"><title>2026-04-14: 2 contributions</title>
-<path d="M242.2,179.0107866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M242.2,179.0107866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M247.2,184.0107866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M247.2,184.0107866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:445.3px 201.5px;animation-delay:0.825s"><title>2026-07-29: 0 contributions</title>
+<path d="M242.2,179.21242183385672l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M242.2,179.21242183385672l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M247.2,184.21242183385672l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M247.2,184.21242183385672l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:445.3px 201.5px;animation-delay:0.825s"><title>2026-07-29: 0 contributions</title>
 <path d="M445.3,201.5l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:648.4px 201.75px;animation-delay:1.215s"><title>2026-11-12: 0 contributions</title>
 <path d="M648.4,201.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -355,8 +357,8 @@
 </g><g class="building" style="transform-origin:432.09999999999997px 202.15px;animation-delay:0.802s"><title>2026-07-22: 0 contributions</title>
 <path d="M432.09999999999997,202.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:635.1999999999999px 202.4px;animation-delay:1.192s"><title>2026-11-05: 5 contributions</title>
-<path d="M635.1999999999999,170.14241040597702l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M635.1999999999999,170.14241040597702l5,5v32.25758959402299l-5,-5z" fill="#033a16"/><path d="M640.1999999999999,175.14241040597702l10,-4v32.25758959402299l-10,4z" fill="#033a16"/><path d="M640.1999999999999,175.14241040597702l10,-4v32.25758959402299l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:215.79999999999998px 202.55px;animation-delay:0.389s"><title>2026-03-31: 0 contributions</title>
+<path d="M635.1999999999999,170.4612235909163l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M635.1999999999999,170.4612235909163l5,5v31.938776409083705l-5,-5z" fill="#033a16"/><path d="M640.1999999999999,175.4612235909163l10,-4v31.938776409083705l-10,4z" fill="#033a16"/><path d="M640.1999999999999,175.4612235909163l10,-4v31.938776409083705l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:215.79999999999998px 202.55px;animation-delay:0.389s"><title>2026-03-31: 0 contributions</title>
 <path d="M215.79999999999998,202.55l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:418.9px 202.8px;animation-delay:0.779s"><title>2026-07-15: 0 contributions</title>
 <path d="M418.9,202.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -373,8 +375,8 @@
 </g><g class="building" style="transform-origin:392.5px 204.1px;animation-delay:0.733s"><title>2026-07-01: 0 contributions</title>
 <path d="M392.5,204.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:595.5999999999999px 204.35px;animation-delay:1.123s"><title>2026-10-15: 1 contributions</title>
-<path d="M595.5999999999999,187.16003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M595.5999999999999,187.16003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M600.5999999999999,192.16003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M600.5999999999999,192.16003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:176.2px 204.5px;animation-delay:0.320s"><title>2026-03-10: 0 contributions</title>
+<path d="M595.5999999999999,187.30261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M595.5999999999999,187.30261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M600.5999999999999,192.30261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M600.5999999999999,192.30261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:176.2px 204.5px;animation-delay:0.320s"><title>2026-03-10: 0 contributions</title>
 <path d="M176.2,204.5l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:379.3px 204.75px;animation-delay:0.710s"><title>2026-06-24: 0 contributions</title>
 <path d="M379.3,204.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -399,16 +401,16 @@
 </g><g class="building" style="transform-origin:542.8px 206.95px;animation-delay:1.031s"><title>2026-09-17: 0 contributions</title>
 <path d="M542.8,206.95l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:123.39999999999999px 207.1px;animation-delay:0.228s"><title>2026-02-10: 4 contributions</title>
-<path d="M123.39999999999999,177.72007070598949l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M123.39999999999999,177.72007070598949l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M128.39999999999998,182.72007070598949l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M128.39999999999998,182.72007070598949l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:326.5px 207.35px;animation-delay:0.618s"><title>2026-05-27: 0 contributions</title>
+<path d="M123.39999999999999,178.00522588744846l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M123.39999999999999,178.00522588744846l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M128.39999999999998,183.00522588744846l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M128.39999999999998,183.00522588744846l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:326.5px 207.35px;animation-delay:0.618s"><title>2026-05-27: 0 contributions</title>
 <path d="M326.5,207.35l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:529.6px 207.6px;animation-delay:1.008s"><title>2026-09-10: 0 contributions</title>
 <path d="M529.6,207.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:110.2px 207.75px;animation-delay:0.205s"><title>2026-02-03: 0 contributions</title>
 <path d="M110.2,207.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:732.6999999999999px 207.85px;animation-delay:1.398s"><title>2026-12-25: 6 contributions</title>
-<path d="M732.6999999999999,172.99080663227105l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M732.6999999999999,172.99080663227105l5,5v34.85919336772895l-5,-5z" fill="#033a16"/><path d="M737.6999999999999,177.99080663227105l10,-4v34.85919336772895l-10,4z" fill="#033a16"/><path d="M737.6999999999999,177.99080663227105l10,-4v34.85919336772895l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:313.3px 208px;animation-delay:0.595s"><title>2026-05-20: 0 contributions</title>
+<path d="M732.6999999999999,173.3400489783137l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M732.6999999999999,173.3400489783137l5,5v34.50995102168632l-5,-5z" fill="#033a16"/><path d="M737.6999999999999,178.3400489783137l10,-4v34.50995102168632l-10,4z" fill="#033a16"/><path d="M737.6999999999999,178.3400489783137l10,-4v34.50995102168632l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:313.3px 208px;animation-delay:0.595s"><title>2026-05-20: 0 contributions</title>
 <path d="M313.3,208l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:516.4px 208.25px;animation-delay:0.985s"><title>2026-09-03: 0 contributions</title>
 <path d="M516.4,208.25l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -427,8 +429,8 @@
 </g><g class="building" style="transform-origin:286.90000000000003px 209.3px;animation-delay:0.549s"><title>2026-05-06: 0 contributions</title>
 <path d="M286.90000000000003,209.3l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:489.99999999999994px 209.55px;animation-delay:0.939s"><title>2026-08-20: 4 contributions</title>
-<path d="M489.99999999999994,180.17007070598947l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M489.99999999999994,180.17007070598947l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M494.99999999999994,185.17007070598947l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M494.99999999999994,185.17007070598947l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:70.6px 209.7px;animation-delay:0.136s"><title>2026-01-13: 0 contributions</title>
+<path d="M489.99999999999994,180.45522588744848l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M489.99999999999994,180.45522588744848l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M494.99999999999994,185.45522588744848l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M494.99999999999994,185.45522588744848l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:70.6px 209.7px;animation-delay:0.136s"><title>2026-01-13: 0 contributions</title>
 <path d="M70.6,209.7l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:693.0999999999999px 209.8px;animation-delay:1.329s"><title>2026-12-04: 0 contributions</title>
 <path d="M693.0999999999999,209.8l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -449,14 +451,14 @@
 </g><g class="building" style="transform-origin:666.6999999999999px 211.1px;animation-delay:1.283s"><title>2026-11-20: 0 contributions</title>
 <path d="M666.6999999999999,211.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:247.3px 211.25px;animation-delay:0.480s"><title>2026-04-15: 2 contributions</title>
-<path d="M247.3,189.0107866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M247.3,189.0107866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M252.3,194.0107866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M252.3,194.0107866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:450.4px 211.5px;animation-delay:0.870s"><title>2026-07-30: 0 contributions</title>
+<path d="M247.3,189.21242183385672l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M247.3,189.21242183385672l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M252.3,194.21242183385672l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M252.3,194.21242183385672l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:450.4px 211.5px;animation-delay:0.870s"><title>2026-07-30: 0 contributions</title>
 <path d="M450.4,211.5l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:653.5px 211.75px;animation-delay:1.260s"><title>2026-11-13: 0 contributions</title>
 <path d="M653.5,211.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:234.1px 211.9px;animation-delay:0.457s"><title>2026-04-08: 18 contributions</title>
-<path d="M234.1,155.18236001406981l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M234.1,155.18236001406981l5,5v56.71763998593019l-5,-5z" fill="#196c2e"/><path d="M239.1,160.18236001406981l10,-4v56.71763998593019l-10,4z" fill="#196c2e"/><path d="M239.1,160.18236001406981l10,-4v56.71763998593019l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:437.19999999999993px 212.15px;animation-delay:0.847s"><title>2026-07-23: 0 contributions</title>
+<path d="M234.1,155.78726550157018l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M234.1,155.78726550157018l5,5v56.112734498429816l-5,-5z" fill="#196c2e"/><path d="M239.1,160.78726550157018l10,-4v56.112734498429816l-10,4z" fill="#196c2e"/><path d="M239.1,160.78726550157018l10,-4v56.112734498429816l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:437.19999999999993px 212.15px;animation-delay:0.847s"><title>2026-07-23: 0 contributions</title>
 <path d="M437.19999999999993,212.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:640.3px 212.4px;animation-delay:1.237s"><title>2026-11-06: 0 contributions</title>
 <path d="M640.3,212.4l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -491,8 +493,8 @@
 </g><g class="building" style="transform-origin:574.3px 215.65px;animation-delay:1.122s"><title>2026-10-02: 0 contributions</title>
 <path d="M574.3,215.65l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:154.9px 215.8px;animation-delay:0.319s"><title>2026-02-25: 14 contributions</title>
-<path d="M154.9,165.18932873401957l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M154.9,165.18932873401957l5,5v50.610671265980436l-5,-5z" fill="#196c2e"/><path d="M159.9,170.18932873401957l10,-4v50.610671265980436l-10,4z" fill="#196c2e"/><path d="M159.9,170.18932873401957l10,-4v50.610671265980436l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:357.99999999999994px 216.05px;animation-delay:0.709s"><title>2026-06-11: 0 contributions</title>
+<path d="M154.9,165.722805229561l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M154.9,165.722805229561l5,5v50.077194770439l-5,-5z" fill="#196c2e"/><path d="M159.9,170.722805229561l10,-4v50.077194770439l-10,4z" fill="#196c2e"/><path d="M159.9,170.722805229561l10,-4v50.077194770439l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:357.99999999999994px 216.05px;animation-delay:0.709s"><title>2026-06-11: 0 contributions</title>
 <path d="M357.99999999999994,216.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:561.0999999999999px 216.3px;animation-delay:1.099s"><title>2026-09-25: 0 contributions</title>
 <path d="M561.0999999999999,216.3l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -503,30 +505,30 @@
 </g><g class="building" style="transform-origin:547.9px 216.95px;animation-delay:1.076s"><title>2026-09-18: 0 contributions</title>
 <path d="M547.9,216.95l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:128.5px 217.1px;animation-delay:0.273s"><title>2026-02-11: 9 contributions</title>
-<path d="M128.5,175.53010605898422l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M128.5,175.53010605898422l5,5v41.56989394101578l-5,-5z" fill="#033a16"/><path d="M133.5,180.53010605898422l10,-4v41.56989394101578l-10,4z" fill="#033a16"/><path d="M133.5,180.53010605898422l10,-4v41.56989394101578l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:331.59999999999997px 217.35px;animation-delay:0.663s"><title>2026-05-28: 0 contributions</title>
+<path d="M128.5,175.9578388311727l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M128.5,175.9578388311727l5,5v41.14216116882731l-5,-5z" fill="#033a16"/><path d="M133.5,180.9578388311727l10,-4v41.14216116882731l-10,4z" fill="#033a16"/><path d="M133.5,180.9578388311727l10,-4v41.14216116882731l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:331.59999999999997px 217.35px;animation-delay:0.663s"><title>2026-05-28: 0 contributions</title>
 <path d="M331.59999999999997,217.35l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:534.7px 217.6px;animation-delay:1.053s"><title>2026-09-11: 0 contributions</title>
 <path d="M534.7,217.6l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:115.3px 217.75px;animation-delay:0.250s"><title>2026-02-04: 0 contributions</title>
 <path d="M115.3,217.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:737.8px 217.85px;animation-delay:1.443s"><title>2026-12-26: 32 contributions</title>
-<path d="M737.8,143.89314668542642l10,-4 5,5 -10,4z" fill="#56d364" stroke="#30363d" stroke-width=".35"/>
-<path d="M737.8,143.89314668542642l5,5v73.95685331457359l-5,-5z" fill="#56d364"/><path d="M742.8,148.89314668542642l10,-4v73.95685331457359l-10,4z" fill="#56d364"/><path d="M742.8,148.89314668542642l10,-4v73.95685331457359l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:318.4px 218px;animation-delay:0.640s"><title>2026-05-21: 0 contributions</title>
+<path d="M737.8,144.69968733542692l10,-4 5,5 -10,4z" fill="#2ea043" stroke="#30363d" stroke-width=".35"/>
+<path d="M737.8,144.69968733542692l5,5v73.15031266457308l-5,-5z" fill="#2ea043"/><path d="M742.8,149.69968733542692l10,-4v73.15031266457308l-10,4z" fill="#2ea043"/><path d="M742.8,149.69968733542692l10,-4v73.15031266457308l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:318.4px 218px;animation-delay:0.640s"><title>2026-05-21: 0 contributions</title>
 <path d="M318.4,218l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:521.5px 218.25px;animation-delay:1.030s"><title>2026-09-04: 0 contributions</title>
 <path d="M521.5,218.25l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:102.1px 218.4px;animation-delay:0.227s"><title>2026-01-28: 0 contributions</title>
 <path d="M102.1,218.4l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:724.6px 218.5px;animation-delay:1.420s"><title>2026-12-19: 8 contributions</title>
-<path d="M724.6,179.0215733427132l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M724.6,179.0215733427132l5,5v39.478426657286796l-5,-5z" fill="#033a16"/><path d="M729.6,184.0215733427132l10,-4v39.478426657286796l-10,4z" fill="#033a16"/><path d="M729.6,184.0215733427132l10,-4v39.478426657286796l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:305.19999999999993px 218.65px;animation-delay:0.617s"><title>2026-05-14: 0 contributions</title>
+<path d="M724.6,179.42484366771345l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M724.6,179.42484366771345l5,5v39.07515633228654l-5,-5z" fill="#033a16"/><path d="M729.6,184.42484366771345l10,-4v39.07515633228654l-10,4z" fill="#033a16"/><path d="M729.6,184.42484366771345l10,-4v39.07515633228654l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:305.19999999999993px 218.65px;animation-delay:0.617s"><title>2026-05-14: 0 contributions</title>
 <path d="M305.19999999999993,218.65l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:508.29999999999995px 218.9px;animation-delay:1.007s"><title>2026-08-28: 0 contributions</title>
 <path d="M508.29999999999995,218.9l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:88.89999999999999px 219.05px;animation-delay:0.204s"><title>2026-01-21: 11 contributions</title>
-<path d="M88.89999999999999,173.62046105818644l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
-<path d="M88.89999999999999,173.62046105818644l5,5v45.42953894181356l-5,-5z" fill="#196c2e"/><path d="M93.89999999999999,178.62046105818644l10,-4v45.42953894181356l-10,4z" fill="#196c2e"/><path d="M93.89999999999999,178.62046105818644l10,-4v45.42953894181356l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:711.4px 219.15px;animation-delay:1.397s"><title>2026-12-12: 0 contributions</title>
+<path d="M88.89999999999999,174.09333743014903l10,-4 5,5 -10,4z" fill="#196c2e" stroke="#30363d" stroke-width=".35"/>
+<path d="M88.89999999999999,174.09333743014903l5,5v44.956662569850984l-5,-5z" fill="#196c2e"/><path d="M93.89999999999999,179.09333743014903l10,-4v44.956662569850984l-10,4z" fill="#196c2e"/><path d="M93.89999999999999,179.09333743014903l10,-4v44.956662569850984l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:711.4px 219.15px;animation-delay:1.397s"><title>2026-12-12: 0 contributions</title>
 <path d="M711.4,219.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:292px 219.3px;animation-delay:0.594s"><title>2026-05-07: 0 contributions</title>
 <path d="M292,219.3l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -573,22 +575,22 @@
 </g><g class="building" style="transform-origin:212.79999999999998px 223.2px;animation-delay:0.456s"><title>2026-03-26: 0 contributions</title>
 <path d="M212.79999999999998,223.2l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:415.9px 223.45px;animation-delay:0.846s"><title>2026-07-10: 1 contributions</title>
-<path d="M415.9,206.26003535299472l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M415.9,206.26003535299472l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M420.9,211.26003535299472l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M420.9,211.26003535299472l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:619px 223.7px;animation-delay:1.236s"><title>2026-10-24: 2 contributions</title>
-<path d="M619,201.4607866713566l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M619,201.4607866713566l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M624,206.4607866713566l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M624,206.4607866713566l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:199.6px 223.85px;animation-delay:0.433s"><title>2026-03-19: 0 contributions</title>
+<path d="M415.9,206.40261294372422l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M415.9,206.40261294372422l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M420.9,211.40261294372422l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M420.9,211.40261294372422l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:619px 223.7px;animation-delay:1.236s"><title>2026-10-24: 2 contributions</title>
+<path d="M619,201.6624218338567l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M619,201.6624218338567l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M624,206.6624218338567l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M624,206.6624218338567l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:199.6px 223.85px;animation-delay:0.433s"><title>2026-03-19: 0 contributions</title>
 <path d="M199.6,223.85l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:402.7px 224.1px;animation-delay:0.823s"><title>2026-07-03: 0 contributions</title>
 <path d="M402.7,224.1l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:605.8px 224.35px;animation-delay:1.213s"><title>2026-10-17: 4 contributions</title>
-<path d="M605.8,194.97007070598949l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M605.8,194.97007070598949l5,5v29.379929294010523l-5,-5z" fill="#033a16"/><path d="M610.8,199.97007070598949l10,-4v29.379929294010523l-10,4z" fill="#033a16"/><path d="M610.8,199.97007070598949l10,-4v29.379929294010523l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:186.4px 224.5px;animation-delay:0.410s"><title>2026-03-12: 0 contributions</title>
+<path d="M605.8,195.25522588744846l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M605.8,195.25522588744846l5,5v29.094774112551537l-5,-5z" fill="#033a16"/><path d="M610.8,200.25522588744846l10,-4v29.094774112551537l-10,4z" fill="#033a16"/><path d="M610.8,200.25522588744846l10,-4v29.094774112551537l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:186.4px 224.5px;animation-delay:0.410s"><title>2026-03-12: 0 contributions</title>
 <path d="M186.4,224.5l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:389.5px 224.75px;animation-delay:0.800s"><title>2026-06-26: 0 contributions</title>
 <path d="M389.5,224.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:592.6px 225px;animation-delay:1.190s"><title>2026-10-10: 8 contributions</title>
-<path d="M592.6,185.5215733427132l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M592.6,185.5215733427132l5,5v39.478426657286796l-5,-5z" fill="#033a16"/><path d="M597.6,190.5215733427132l10,-4v39.478426657286796l-10,4z" fill="#033a16"/><path d="M597.6,190.5215733427132l10,-4v39.478426657286796l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:173.20000000000002px 225.15px;animation-delay:0.387s"><title>2026-03-05: 0 contributions</title>
+<path d="M592.6,185.92484366771345l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M592.6,185.92484366771345l5,5v39.07515633228654l-5,-5z" fill="#033a16"/><path d="M597.6,190.92484366771345l10,-4v39.07515633228654l-10,4z" fill="#033a16"/><path d="M597.6,190.92484366771345l10,-4v39.07515633228654l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:173.20000000000002px 225.15px;animation-delay:0.387s"><title>2026-03-05: 0 contributions</title>
 <path d="M173.20000000000002,225.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:376.29999999999995px 225.4px;animation-delay:0.777s"><title>2026-06-19: 0 contributions</title>
 <path d="M376.29999999999995,225.4l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -599,8 +601,8 @@
 </g><g class="building" style="transform-origin:363.09999999999997px 226.05px;animation-delay:0.754s"><title>2026-06-12: 0 contributions</title>
 <path d="M363.09999999999997,226.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:566.1999999999999px 226.3px;animation-delay:1.144s"><title>2026-09-26: 3 contributions</title>
-<path d="M566.1999999999999,200.1863618889185l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M566.1999999999999,200.1863618889185l5,5v26.113638111081528l-5,-5z" fill="#033a16"/><path d="M571.1999999999999,205.1863618889185l10,-4v26.113638111081528l-10,4z" fill="#033a16"/><path d="M571.1999999999999,205.1863618889185l10,-4v26.113638111081528l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:146.79999999999998px 226.45px;animation-delay:0.341s"><title>2026-02-19: 0 contributions</title>
+<path d="M566.1999999999999,200.43331352008272l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M566.1999999999999,200.43331352008272l5,5v25.866686479917284l-5,-5z" fill="#033a16"/><path d="M571.1999999999999,205.43331352008272l10,-4v25.866686479917284l-10,4z" fill="#033a16"/><path d="M571.1999999999999,205.43331352008272l10,-4v25.866686479917284l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:146.79999999999998px 226.45px;animation-delay:0.341s"><title>2026-02-19: 0 contributions</title>
 <path d="M146.79999999999998,226.45l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:349.9px 226.7px;animation-delay:0.731s"><title>2026-06-05: 0 contributions</title>
 <path d="M349.9,226.7l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -623,10 +625,10 @@
 </g><g class="building" style="transform-origin:310.29999999999995px 228.65px;animation-delay:0.662s"><title>2026-05-15: 0 contributions</title>
 <path d="M310.29999999999995,228.65l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:513.4px 228.9px;animation-delay:1.052s"><title>2026-08-29: 2 contributions</title>
-<path d="M513.4,206.66078667135662l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M513.4,206.66078667135662l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M518.4,211.66078667135662l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M518.4,211.66078667135662l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:94px 229.05px;animation-delay:0.249s"><title>2026-01-22: 2 contributions</title>
-<path d="M94,206.81078667135662l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M94,206.81078667135662l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M99,211.81078667135662l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M99,211.81078667135662l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:297.1px 229.3px;animation-delay:0.639s"><title>2026-05-08: 0 contributions</title>
+<path d="M513.4,206.86242183385673l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M513.4,206.86242183385673l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M518.4,211.86242183385673l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M518.4,211.86242183385673l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:94px 229.05px;animation-delay:0.249s"><title>2026-01-22: 2 contributions</title>
+<path d="M94,207.01242183385673l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M94,207.01242183385673l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M99,212.01242183385673l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M99,212.01242183385673l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:297.1px 229.3px;animation-delay:0.639s"><title>2026-05-08: 0 contributions</title>
 <path d="M297.1,229.3l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:500.2px 229.55px;animation-delay:1.029s"><title>2026-08-22: 0 contributions</title>
 <path d="M500.2,229.55l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -653,10 +655,10 @@
 </g><g class="building" style="transform-origin:447.4px 232.15px;animation-delay:0.937s"><title>2026-07-25: 0 contributions</title>
 <path d="M447.4,232.15l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:231.1px 232.55px;animation-delay:0.524s"><title>2026-04-03: 3 contributions</title>
-<path d="M231.1,206.4363618889185l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M231.1,206.4363618889185l5,5v26.113638111081528l-5,-5z" fill="#033a16"/><path d="M236.1,211.4363618889185l10,-4v26.113638111081528l-10,4z" fill="#033a16"/><path d="M236.1,211.4363618889185l10,-4v26.113638111081528l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:434.2px 232.8px;animation-delay:0.914s"><title>2026-07-18: 1 contributions</title>
-<path d="M434.2,215.61003535299474l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M434.2,215.61003535299474l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M439.2,220.61003535299474l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M439.2,220.61003535299474l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:217.89999999999998px 233.2px;animation-delay:0.501s"><title>2026-03-27: 0 contributions</title>
+<path d="M231.1,206.68331352008272l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M231.1,206.68331352008272l5,5v25.866686479917284l-5,-5z" fill="#033a16"/><path d="M236.1,211.68331352008272l10,-4v25.866686479917284l-10,4z" fill="#033a16"/><path d="M236.1,211.68331352008272l10,-4v25.866686479917284l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:434.2px 232.8px;animation-delay:0.914s"><title>2026-07-18: 1 contributions</title>
+<path d="M434.2,215.75261294372424l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M434.2,215.75261294372424l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M439.2,220.75261294372424l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M439.2,220.75261294372424l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:217.89999999999998px 233.2px;animation-delay:0.501s"><title>2026-03-27: 0 contributions</title>
 <path d="M217.89999999999998,233.2l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:421px 233.45px;animation-delay:0.891s"><title>2026-07-11: 0 contributions</title>
 <path d="M421,233.45l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -681,16 +683,16 @@
 </g><g class="building" style="transform-origin:355px 236.7px;animation-delay:0.776s"><title>2026-06-06: 0 contributions</title>
 <path d="M355,236.7l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:138.7px 237.1px;animation-delay:0.363s"><title>2026-02-13: 1 contributions</title>
-<path d="M138.7,219.91003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M138.7,219.91003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M143.7,224.91003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M143.7,224.91003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:341.8px 237.35px;animation-delay:0.753s"><title>2026-05-30: 0 contributions</title>
+<path d="M138.7,220.05261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M138.7,220.05261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M143.7,225.05261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M143.7,225.05261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:341.8px 237.35px;animation-delay:0.753s"><title>2026-05-30: 0 contributions</title>
 <path d="M341.8,237.35l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:125.5px 237.75px;animation-delay:0.340s"><title>2026-02-06: 0 contributions</title>
 <path d="M125.5,237.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:328.6px 238px;animation-delay:0.730s"><title>2026-05-23: 0 contributions</title>
 <path d="M328.6,238l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:112.3px 238.4px;animation-delay:0.317s"><title>2026-01-30: 2 contributions</title>
-<path d="M112.3,216.16078667135662l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M112.3,216.16078667135662l5,5v22.239213328643398l-5,-5z" fill="#033a16"/><path d="M117.3,221.16078667135662l10,-4v22.239213328643398l-10,4z" fill="#033a16"/><path d="M117.3,221.16078667135662l10,-4v22.239213328643398l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:315.4px 238.65px;animation-delay:0.707s"><title>2026-05-16: 0 contributions</title>
+<path d="M112.3,216.36242183385673l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M112.3,216.36242183385673l5,5v22.03757816614327l-5,-5z" fill="#033a16"/><path d="M117.3,221.36242183385673l10,-4v22.03757816614327l-10,4z" fill="#033a16"/><path d="M117.3,221.36242183385673l10,-4v22.03757816614327l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:315.4px 238.65px;animation-delay:0.707s"><title>2026-05-16: 0 contributions</title>
 <path d="M315.4,238.65l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:99.1px 239.05px;animation-delay:0.294s"><title>2026-01-23: 0 contributions</title>
 <path d="M99.1,239.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
@@ -729,16 +731,16 @@
 </g><g class="building" style="transform-origin:130.6px 247.75px;animation-delay:0.385s"><title>2026-02-07: 0 contributions</title>
 <path d="M130.6,247.75l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:117.39999999999999px 248.4px;animation-delay:0.362s"><title>2026-01-31: 5 contributions</title>
-<path d="M117.39999999999999,216.14241040597702l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M117.39999999999999,216.14241040597702l5,5v32.25758959402299l-5,-5z" fill="#033a16"/><path d="M122.39999999999999,221.14241040597702l10,-4v32.25758959402299l-10,4z" fill="#033a16"/><path d="M122.39999999999999,221.14241040597702l10,-4v32.25758959402299l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:104.19999999999999px 249.05px;animation-delay:0.339s"><title>2026-01-24: 0 contributions</title>
+<path d="M117.39999999999999,216.4612235909163l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M117.39999999999999,216.4612235909163l5,5v31.938776409083705l-5,-5z" fill="#033a16"/><path d="M122.39999999999999,221.4612235909163l10,-4v31.938776409083705l-10,4z" fill="#033a16"/><path d="M122.39999999999999,221.4612235909163l10,-4v31.938776409083705l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:104.19999999999999px 249.05px;animation-delay:0.339s"><title>2026-01-24: 0 contributions</title>
 <path d="M104.19999999999999,249.05l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:91px 249.7px;animation-delay:0.316s"><title>2026-01-17: 0 contributions</title>
 <path d="M91,249.7l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><g class="building" style="transform-origin:77.8px 250.35px;animation-delay:0.293s"><title>2026-01-10: 1 contributions</title>
-<path d="M77.8,233.16003535299473l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
-<path d="M77.8,233.16003535299473l5,5v17.18996464700526l-5,-5z" fill="#033a16"/><path d="M82.8,238.16003535299473l10,-4v17.18996464700526l-10,4z" fill="#033a16"/><path d="M82.8,238.16003535299473l10,-4v17.18996464700526l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:64.6px 251px;animation-delay:0.270s"><title>2026-01-03: 0 contributions</title>
+<path d="M77.8,233.30261294372423l10,-4 5,5 -10,4z" fill="#033a16" stroke="#30363d" stroke-width=".35"/>
+<path d="M77.8,233.30261294372423l5,5v17.047387056275767l-5,-5z" fill="#033a16"/><path d="M82.8,238.30261294372423l10,-4v17.047387056275767l-10,4z" fill="#033a16"/><path d="M82.8,238.30261294372423l10,-4v17.047387056275767l-10,4z" fill="#000" opacity=".20"/></g><g class="building" style="transform-origin:64.6px 251px;animation-delay:0.270s"><title>2026-01-03: 0 contributions</title>
 <path d="M64.6,251l10,-4 5,5 -10,4z" fill="#151b23" stroke="#30363d" stroke-width=".35"/>
 </g><path d="M725.4,165.2V275H650" fill="none" stroke="#9198a1" stroke-width=".7" stroke-dasharray="3 4"/>
-<text x="650" y="293" text-anchor="middle" class="caption">Peak: 42 · 2026-12-27</text>
+<text x="650" y="293" text-anchor="middle" class="caption">Peak: 43 · 2026-12-27</text>
 <text x="28" y="319" class="caption">Real GitHub activity · square-root height scale · refreshed daily</text>
 </svg>
